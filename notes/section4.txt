@@ -1,0 +1,10 @@
+Overall Data Preparation & Scope Decisions:-
+
+The dataset initially contained over one million transactional records with missing customer identifiers, duplicate entries, return transactions, extreme outliers, and geographic imbalance.
+The following decisions were made to preserve analytical integrity:
+Transactions without CustomerID were removed because segmentation requires customer-level aggregation.
+Fully identical duplicate rows were removed to prevent artificial inflation of revenue and frequency.
+Return transactions and cancellations were retained to reflect net customer spending behavior.
+Extreme transaction values were examined but not aggressively capped to preserve high-value customer signals.
+Geographic concentration analysis revealed dominant UK behavior, leading to a scope definition focused exclusively on UK customers for consistent segmentation modeling.
+These decisions ensure that subsequent RFM modeling reflects realistic business behavior while maintaining statistical stability and interpretability.

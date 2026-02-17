@@ -1,0 +1,10 @@
+Segment,Customers,% Customers,Revenue,% Revenue,Avg_Recency,Avg_Frequency,Avg_Monetary,Priority
+champions,520,30.87,9.78,12693.69,6600721.274,48.65,8.03,Very High
+loyal_customers,653,15.04,12.28,4636.9,3027892.723,22.32,50.62,High
+hibernating,1849,1.99,34.77,520.51,962425.181,7.09,437.3,Low
+potential_loyalists,535,5.77,10.06,1551.91,830272.672,6.12,18.42,Medium
+at_risk,276,10.24,5.19,2717.4,750002.022,5.53,340.86,High
+need_attention,256,7.72,4.81,2290.76,586433.642,4.32,106.82,Moderate
+about_to_sleep,633,2.64,11.9,731.66,463139.153,3.41,109.56,Moderate
+promising,373,2.0,7.01,548.6,204629.32,1.51,37.12,Low
+new_customers,223,2.08,4.19,640.13,142748.3,1.05,10.19,Medium

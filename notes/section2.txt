@@ -1,0 +1,8 @@
+Section 2 - Data Understanding Summary
+The Online Retail II dataset contains 1,067,371 transaction records spanning from December 1, 2009 to December 9, 2011, providing nearly two years of transactional history. This time range is sufficient for behavioral analysis and recency-based metrics.
+However, several important data quality issues were identified:
+Approximately 23% of the data has missing CustomerID values (243,007 rows). Since customer-level aggregation is required for segmentation, these records cannot directly contribute to RFM analysis.
+There are 22,950 transactions with negative quantities, indicating product returns or cancellations.
+The dataset is transactional (not customer-level) and must be aggregated before modeling.
+The presence of returns suggests revenue calculations must account for negative values carefully.
+Overall, while the dataset is large and behaviorally rich, it requires careful preprocessing before feature engineering and segmentation.

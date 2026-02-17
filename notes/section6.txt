@@ -1,0 +1,10 @@
+SECTION 6 - RFM SCORING & SEGMENT ANALYSIS
+
+In this section, raw transactional metrics were transformed into standardized RFM scores using quantile-based ranking. Recency was scored inversely to reflect the freshness of customer activity, while Frequency and Monetary were scored in ascending order to reflect engagement and revenue contribution.
+Customers were then grouped into interpretable behavioral segments using combinations of Recency and Frequency scores. Monetary values were retained for revenue analysis rather than direct segment assignment, avoiding distortion from outliers.
+The segmentation revealed a significant concentration of customers in the “hibernating” segment (~35%), highlighting a large inactive customer base. In contrast, the “champions” segment, though smaller in number, accounts for approximately 49% of total revenue, demonstrating that a minority of highly engaged customers drive a disproportionate share of revenue.
+This distribution underscores two critical business realities:
+Revenue concentration: high-value, highly active customers are the primary revenue drivers.
+Reactivation opportunity: a substantial portion of the customer base is dormant and could be targeted for engagement campaigns.
+The RFM heatmap further validated behavioral separation across segments, confirming that Recency and Frequency effectively capture meaningful lifecycle stages.
+Overall, this analysis successfully converted transactional data into interpretable customer personas, providing a strong foundation for churn prediction, targeted marketing, and advanced modeling initiatives.
