@@ -1,9 +1,9 @@
 # Customer Segmentation & Revenue Intelligence
 
 ## Live Demo
-https://your-app-name.streamlit.app
+https://customer-segmentation-analytics-vo6vebelvndjuhskmugz94.streamlit.app/
 
----
+
 
 ## Project Overview
 
@@ -11,7 +11,6 @@ This project develops a complete customer segmentation framework using RFM (Rece
 
 The objective is to transform raw transaction records into actionable business intelligence that supports strategic marketing prioritization and revenue protection.
 
----
 
 ## Dataset
 
@@ -20,7 +19,6 @@ The objective is to transform raw transaction records into actionable business i
 - Filtered to UK customers for behavioral consistency
 - Cleaned for missing Customer IDs and anomalous records
 
----
 
 ## Methodology
 
@@ -32,16 +30,12 @@ The objective is to transform raw transaction records into actionable business i
 6. Strategic Prioritization  
 7. Financial Impact Simulation  
 
----
-
 ## Key Insights
 
 - Top 10% of customers contribute 61% of total revenue.
 - Champions alone generate ~49% of revenue.
 - Revenue is highly concentrated (Pareto-like distribution).
 - Small retention improvements in high-value segments yield measurable financial gains.
-
----
 
 ## Streamlit Dashboard Features
 
