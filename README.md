@@ -1,4 +1,4 @@
-# Customer Segmentation & Revenue Intelligence
+# Customer Segmentation Analytics
 
 ## Live Demo
 https://customer-segmentation-analytics-vo6vebelvndjuhskmugz94.streamlit.app/
